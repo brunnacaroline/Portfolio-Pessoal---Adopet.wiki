@@ -59,5 +59,5 @@ Feature: Testes Funcionais do Sistema Adopet
     Given que o usuário escolheu um pet
     And clicou em “adotar”
     When o sistema confirmar a adoção
-    Then deve exibir a mensagem “A Adopet Brunna fica feliz em telo junto nessa jornada Não compre, Adote”
+    Then deve exibir a mensagem “A Adopet fica feliz em telo junto nessa jornada Não compre, Adote”
 ```
