@@ -2,7 +2,7 @@ Feature: Testes Funcionais do Sistema Adopet
 
   # Funcionalidade: Login
 
-  Scenario: Exibir toast vermelho ao ocorrer erro no site
+  # Scenario: Exibir toast vermelho ao ocorrer erro no site
     Given que o site retorna um erro inesperado
     When o usuário estiver navegando
     Then deve ser exibido um toast com a cor vermelha
