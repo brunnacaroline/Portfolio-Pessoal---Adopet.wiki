@@ -1,8 +1,9 @@
+```gherkin
 Feature: Testes Funcionais do Sistema Adopet
 
   # Funcionalidade: Login
 
-  # Scenario: Exibir toast vermelho ao ocorrer erro no site
+  Scenario: Exibir toast vermelho ao ocorrer erro no site
     Given que o site retorna um erro inesperado
     When o usuário estiver navegando
     Then deve ser exibido um toast com a cor vermelha
@@ -59,4 +60,4 @@ Feature: Testes Funcionais do Sistema Adopet
     And clicou em “adotar”
     When o sistema confirmar a adoção
     Then deve exibir a mensagem “A Adopet Brunna fica feliz em telo junto nessa jornada Não compre, Adote”
-
+```
